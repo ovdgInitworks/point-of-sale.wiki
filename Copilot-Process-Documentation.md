@@ -44,3 +44,13 @@ To make it clearer for the user which product is currently selected, I will add 
 1. **Persistent Selection**: The selected product button remains visually highlighted using the selected CSS class.
 2. **Selected Product Info**: Added a text display below the product buttons to show the currently selected product details.
 3. **Styling**: Improved the visual clarity of the selected product and added bold text for better emphasis.
+
+# Q5 - Add backspace button for quantity
+Next to the "clear" button for specifying the quantity, could you also add a button for removing the last entered digit? This way the user can erase one digit instead of clearing all. Please place the button of the left side of the "clear" button.
+
+# A5 - Add backspace button for quantity
+Here's the updated code to add a "Remove Last Digit" button next to the "Clear" button in the calculator section.
+
+### Changes Made:
+1. **Added "Remove Last Digit" Button**: This button removes the last digit from the quantity.
+1. **Positioning**: The "Remove Last Digit" button is placed to the left of the "Clear" button.
