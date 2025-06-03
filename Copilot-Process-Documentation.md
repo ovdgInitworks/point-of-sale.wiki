@@ -1,7 +1,7 @@
-# Q1 - create Vite application
+# Q1 - Create Vite application
 Create a simple React web application in this project directory using Vite react-ts template. This application is a cash registry system where a user can select certain products that already exist in the system (you can create placeholder items for now). The user should be able to enter the amount for a certain product, and then submit the item(s) to the shopping cart. The system should show the current total amount in euros for all selected items. It should also be possible to have a VAT percentage on certain items. Also, a user should be able to remove selected items from the shopping cart.
 
-# A1 - create Vite application
+# A1 - Create Vite application
 Sure, here's a proposed directory structure for a React web application using Vite for a cash register system.
 
 ### Key Features Implemented:
