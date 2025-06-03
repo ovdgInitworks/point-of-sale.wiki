@@ -24,7 +24,7 @@ To make the application visually appealing, I'll add some basic styling to the A
 3. **Responsive Design**: Ensured the layout looks clean and user-friendly.
 
 # Q3 - Using buttons
-Could you create buttons for each individual product for the user to click on in stead of a dropdown list? Also in stead of the amount input field, could you create an interface that resembles a calculator, where the user can press a button to specify the amount?
+Could you create buttons for each individual product for the user to click on instead of a dropdown list? Also instead of the amount input field, could you create an interface that resembles a calculator, where the user can press a button to specify the amount?
 
 # A3 - Using buttons
 To implement the requested changes, I'll replace the dropdown list with individual buttons for each product and create a calculator-like interface for specifying the quantity. Here's the updated code.
